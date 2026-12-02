@@ -9,7 +9,7 @@ Three ways to give Claude the live web through [SpecStream](https://specstream.a
 | `agent_sdk.py` | A Claude Agent SDK agent with SpecStream as an HTTP MCP server |
 | `specstream_api.py` | The two calls the client tools wrap, `search()` and `extract()`, standard library only |
 
-All three run Claude Opus 5.5 with server side refusal fallbacks on.
+`tool_runner.py` and `mcp_connector.py` run Claude Opus 5.5 with server side refusal fallbacks on; `agent_sdk.py` uses the Agent SDK's default model.
 
 ## Run it
 
